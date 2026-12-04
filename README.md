@@ -1,4 +1,4 @@
-# SentiFact / ASCA-SA
+# SentiFact
 
 本仓库是论文 **Salience-Guided Counterfactual Framework for Multimodal Sentiment Analysis** 的代码实现。项目面向图文多模态情感分析（Multimodal Sentiment Analysis, MSA），重点解决训练数据中常见的语义偏差问题：一些高频但情感贡献较弱的词或视觉语义描述，可能与错误情感类别形成伪相关，从而误导模型预测。
 
